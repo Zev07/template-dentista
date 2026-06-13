@@ -1,26 +1,34 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* ==========================================
+     PALETA PASTEL PREMIUM (Nude, Areia e Ouro)
+     ========================================== */
+     
+  /* Fundo principal: Um off-white levemente perolado/creme, não agride os olhos */
+  --color-primary: #FCFAF8; 
+  
+  /* Fundo secundário (Seções): Um tom pastel de "Areia" ou "Nude" ultra chique */
+  --color-primary-light: #F4EFEA; 
+  
+  /* Ouro Velho: Mantido, pois ele ancora o luxo no fundo pastel */
+  --color-accent: #B8925A; 
+  
+  /* Tipografia: Em vez de preto, um marrom/chumbo profundíssimo (Café Expresso) */
+  --color-secondary: #2C2A28; 
+  
+  /* Textos de apoio: Cinza aquecido */
+  --color-secondary-light: #6B655F; 
+  
+  /* Superfície (Cards, formulários): Um pastel um pouco mais denso */
+  --color-surface: #EBE5DF; 
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  body {
+    background-color: var(--color-primary);
+    color: var(--color-secondary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale; 
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
