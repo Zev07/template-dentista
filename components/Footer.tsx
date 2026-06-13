@@ -18,17 +18,17 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-[#A1A1AA] text-sm leading-relaxed max-w-xs font-light">
-              Delivering premium services with digital innovation and professional excellence.
+              Entregando serviços premium com inovação digital e excelência profissional.
             </p>
             <div className="inline-block px-3 py-1 border border-white/10 text-[10px] tracking-[0.2em] text-[#A1A1AA] uppercase bg-white/5">
-              License: 123.456
+              Licença: 123.456
             </div>
           </div>
 
           <div className="lg:pl-10">
-            <h4 className="text-accent text-[11px] font-bold uppercase tracking-[0.3em] mb-8">Navigation</h4>
+            <h4 className="text-accent text-[11px] font-bold uppercase tracking-[0.3em] mb-8">Navegação</h4>
             <ul className="space-y-4">
-              {['Home', 'Services', 'About', 'Contact'].map((item) => (
+              {['Início', 'Serviços', 'Sobre', 'Contato'].map((item) => (
                 <li key={item}>
                   <Link 
                     href={`#${item.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, '')}`} 
@@ -44,11 +44,11 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-accent text-[11px] font-bold uppercase tracking-[0.3em] mb-8">Contact</h4>
+            <h4 className="text-accent text-[11px] font-bold uppercase tracking-[0.3em] mb-8">Contato</h4>
             <ul className="space-y-5 text-sm text-[#A1A1AA] font-light">
               <li className="flex items-start gap-4">
                 <MapPin size={18} className="text-accent shrink-0 mt-0.5" />
-                <span>123 Main Street<br/>City, State 12345</span>
+                <span>Rua Principal, 123<br/>Cidade, Estado 12345</span>
               </li>
               <li className="flex items-center gap-4 group">
                 <Phone size={18} className="text-accent shrink-0" />
@@ -58,13 +58,13 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-4">
                 <Mail size={18} className="text-accent shrink-0" />
-                <span className="opacity-80">contact@brand.com</span>
+                <span className="opacity-80">contato@brand.com</span>
               </li>
             </ul>
           </div>
 
           <div className="lg:text-right">
-            <h4 className="text-accent text-[11px] font-bold uppercase tracking-[0.3em] mb-8 lg:justify-end flex">Social</h4>
+            <h4 className="text-accent text-[11px] font-bold uppercase tracking-[0.3em] mb-8 lg:justify-end flex">Redes Sociais</h4>
             <div className="flex gap-4 lg:justify-end mb-8">
               <a href="#" className="w-12 h-12 rounded-none bg-white/5 border border-white/10 text-white flex items-center justify-center hover:bg-accent hover:border-accent hover:text-[#0A0A0A] transition-all duration-500">
                 <Instagram size={20} />

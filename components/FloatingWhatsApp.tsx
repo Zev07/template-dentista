@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 export default function FloatingWhatsApp() {
   const phone = "5511999999999";
-  const text = encodeURIComponent("Hello! I found your website and would like to get in touch.");
+  const text = encodeURIComponent("Olá! Encontrei seu site e gostaria de entrar em contato.");
   const whatsappUrl = `https://wa.me/${phone}?text=${text}`;
 
   return (
@@ -16,7 +16,7 @@ export default function FloatingWhatsApp() {
       animate={{ scale: 1, opacity: 1 }}
       transition={{ delay: 1, type: 'spring', stiffness: 260, damping: 20 }}
       className="fixed bottom-6 right-6 z-[99] flex items-center justify-center w-14 h-14 bg-[#25D366] rounded-full shadow-2xl hover:bg-[#1EBE5D] hover:scale-110 transition-all duration-300 group"
-      aria-label="WhatsApp"
+      aria-label="Enviar Mensagem no WhatsApp"
     >
       <span className="absolute w-full h-full rounded-full bg-[#25D366] opacity-40 animate-ping pointer-events-none"></span>
       <svg 

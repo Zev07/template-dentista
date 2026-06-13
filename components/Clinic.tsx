@@ -45,16 +45,16 @@ export default function Clinic() {
           >
             <div>
               <span className="text-accent text-[11px] font-bold uppercase tracking-[0.3em] mb-4 block">
-                Your Experience
+                Sua Experiência
               </span>
               <h2 className="text-4xl md:text-5xl font-light tracking-tighter text-secondary leading-tight">
-                Technology, comfort and <br />
-                <span className="text-accent italic font-serif">Excellence</span>
+                Tecnologia, conforto e <br />
+                <span className="text-accent italic font-serif">Excelência</span>
               </h2>
             </div>
             
             <p className="text-secondary-light/80 font-light leading-relaxed">
-              Every detail has been carefully designed to deliver an exceptional experience. From the moment you arrive through the completion of your service, you'll enjoy a welcoming atmosphere, refined ambiance, and cutting-edge technology.
+              Cada detalhe foi cuidadosamente projetado para proporcionar uma experiência excepcional. Do momento em que você chega até o término do seu atendimento, desfruta de ambiente acolhedor, atmosfera refinada e tecnologia de ponta.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-8 pt-6 border-t border-secondary-light/10">
@@ -73,22 +73,22 @@ export default function Clinic() {
               <div className="space-y-3">
                 <div className="flex items-center gap-3 text-secondary">
                   <Clock size={20} className="text-accent" strokeWidth={1.5} />
-                  <h4 className="font-bold text-[11px] uppercase tracking-[0.2em]">Hours</h4>
+                  <h4 className="font-bold text-[11px] uppercase tracking-[0.2em]">Horários</h4>
                 </div>
                 <p className="text-sm text-secondary-light/80 font-light leading-relaxed pl-8">
-                  Monday to Friday: 9AM - 6PM<br />
-                  Saturday: By Appointment<br />
-                  Sunday: Closed
+                  Segunda a Sexta: 9h - 18h<br />
+                  Sábado: Mediante Agendamento<br />
+                  Domingo: Fechado
                 </p>
               </div>
 
               <div className="space-y-3 sm:col-span-2">
                 <div className="flex items-center gap-3 text-secondary">
                   <Car size={20} className="text-accent" strokeWidth={1.5} />
-                  <h4 className="font-bold text-[11px] uppercase tracking-[0.2em]">Amenities</h4>
+                  <h4 className="font-bold text-[11px] uppercase tracking-[0.2em]">Comodidades</h4>
                 </div>
                 <p className="text-sm text-secondary-light/80 font-light leading-relaxed pl-8">
-                  On-site parking available with convenient valet service for your comfort.
+                  Estacionamento no local com serviço de manobrista para seu conforto.
                 </p>
               </div>
 
@@ -96,14 +96,14 @@ export default function Clinic() {
 
             <div className="pt-4">
               <a 
-                href="https://maps.google.com/?q=123+Main+Street+City+State" 
+                href="https://maps.google.com/?q=Rua+Principal+123" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 bg-transparent border border-secondary/20 text-secondary px-8 py-4 hover:border-accent hover:bg-accent hover:text-primary transition-all duration-500 group"
               >
                 <Navigation size={16} className="group-hover:-translate-y-1 transition-transform" />
                 <span className="font-bold tracking-[0.2em] uppercase text-[10px]">
-                  Get Directions
+                  Como Chegar
                 </span>
               </a>
             </div>

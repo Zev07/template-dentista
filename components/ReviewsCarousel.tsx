@@ -57,14 +57,14 @@ export default function ReviewsCarousel() {
             initial={{ opacity: 0 }} whileInView={{ opacity: 1 }}
             className="text-accent text-xs font-bold uppercase tracking-[0.3em] mb-3 block"
           >
-            Testimonials
+            Depoimentos
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
             className="text-3xl md:text-5xl font-light text-secondary tracking-tight leading-tight"
           >
-            The trust of those who <br className="hidden md:block" /> 
-            <span className="italic font-serif">work with us</span>
+            A confiança de quem <br className="hidden md:block" /> 
+            <span className="italic font-serif">trabalha conosco</span>
           </motion.h2>
         </div>
 

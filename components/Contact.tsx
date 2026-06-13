@@ -43,16 +43,16 @@ export default function Contact() {
           >
             <div>
               <span className="text-accent text-[11px] font-bold uppercase tracking-[0.3em] mb-4 block">
-                Get in Touch
+                Entre em Contato
               </span>
               <h2 className="text-4xl md:text-6xl font-light tracking-tighter text-secondary leading-tight">
-                Ready to Get <br />
-                <span className="text-accent italic font-serif">Started?</span>
+                Pronto para <br />
+                <span className="text-accent italic font-serif">Começar?</span>
               </h2>
             </div>
             
             <p className="text-lg md:text-xl text-secondary-light/80 font-light leading-relaxed max-w-md">
-              Fill out the form below and our team will contact you shortly via WhatsApp.
+              Preencha o formulário e nossa equipe entrará em contato via WhatsApp.
             </p>
 
             {/* Selo de Segurança LGPD */}
@@ -60,10 +60,10 @@ export default function Contact() {
               <ShieldCheck className="text-accent shrink-0 mt-1" size={28} strokeWidth={1.5} />
               <div>
                 <h4 className="font-bold text-[11px] uppercase tracking-[0.2em] text-secondary mb-2">
-                  Your Privacy Protected
+                  Sua Privacidade Protegida
                 </h4>
                 <p className="text-sm text-secondary-light/70 font-light leading-relaxed">
-                  Secure environment. Your information is treated with absolute confidentiality and not shared with third parties.
+                  Ambiente seguro. Seus dados são tratados com absoluto sigilo e não são compartilhados com terceiros.
                 </p>
               </div>
             </div>
@@ -87,14 +87,14 @@ export default function Contact() {
               </div>
               <div className="space-y-3 group relative">
                 <label htmlFor="name" className="text-[10px] font-bold uppercase tracking-[0.2em] text-secondary-light/60 group-focus-within:text-accent transition-colors">
-                  Full Name
+                  Nome Completo
                 </label>
                 <input
                   type="text"
                   id="name"
                   required
                   className="w-full bg-transparent border-b border-secondary-light/20 focus:border-accent pb-3 text-secondary text-lg font-light outline-none transition-all placeholder:text-secondary-light/30"
-                  placeholder="Your name"
+                  placeholder="Seu nome"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                 />
@@ -103,7 +103,7 @@ export default function Contact() {
               {/* Service Selection */}
               <div className="space-y-3 group relative">
                 <label htmlFor="service" className="text-[10px] font-bold uppercase tracking-[0.2em] text-secondary-light/60 group-focus-within:text-accent transition-colors">
-                  Interest Area
+                  Área de Interesse
                 </label>
                 <div className="relative">
                   <select
@@ -113,12 +113,12 @@ export default function Contact() {
                     value={formData.service}
                     onChange={(e) => setFormData({ ...formData, service: e.target.value })}
                   >
-                    <option value="" disabled className="bg-primary text-secondary-light">Select your interest...</option>
-                    <option value="Service One" className="bg-primary">Service One</option>
-                    <option value="Service Two" className="bg-primary">Service Two</option>
-                    <option value="Service Three" className="bg-primary">Service Three</option>
-                    <option value="Service Four" className="bg-primary">Service Four</option>
-                    <option value="General Inquiry" className="bg-primary">General Inquiry</option>
+                    <option value="" disabled className="bg-primary text-secondary-light">Selecione seu interesse...</option>
+                    <option value="Serviço Um" className="bg-primary">Serviço Um</option>
+                    <option value="Serviço Dois" className="bg-primary">Serviço Dois</option>
+                    <option value="Serviço Três" className="bg-primary">Serviço Três</option>
+                    <option value="Serviço Quatro" className="bg-primary">Serviço Quatro</option>
+                    <option value="Dúvida Geral" className="bg-primary">Dúvida Geral</option>
                   </select>
                   <ChevronDown className="absolute right-0 top-1 text-secondary-light/50 pointer-events-none group-focus-within:text-accent transition-colors" size={20} />
                 </div>
@@ -130,7 +130,7 @@ export default function Contact() {
                 className="w-full flex items-center justify-between bg-secondary text-primary px-8 py-5 mt-4 hover:bg-accent hover:text-secondary transition-all duration-500 shadow-xl group"
               >
                 <span className="font-bold tracking-[0.2em] uppercase text-[11px]">
-                  Send Message
+                  Enviar Mensagem
                 </span>
                 <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
                   <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />

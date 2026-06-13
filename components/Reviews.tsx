@@ -1,6 +1,6 @@
 'use client';
-import { Star } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { Star } from 'lucide-react';
 
 interface ReviewData {
   name: string;
@@ -53,13 +53,13 @@ export default function Reviews({ initialReviews }: { initialReviews?: ReviewDat
           className="text-center mb-20"
         >
           <span className="text-accent text-[11px] font-bold uppercase tracking-[0.3em] mb-4 block">
-            Testimonials
+            Depoimentos
           </span>
           <h2 className="text-4xl md:text-5xl font-light tracking-tight mb-6">
-            Experiences that <br className="md:hidden"/> <span className="text-accent italic font-serif">Transform</span>
+            Experiências que <br className="md:hidden"/> <span className="text-accent italic font-serif">Transformam</span>
           </h2>
           <p className="text-secondary-light max-w-2xl mx-auto font-light leading-relaxed">
-            See what our satisfied clients have to say about our exceptional service and commitment to quality.
+            Veja o que nossos clientes satisfeitos dizem sobre nosso serviço excepcional e compromisso com qualidade.
           </p>
         </motion.div>
 
@@ -96,6 +96,11 @@ export default function Reviews({ initialReviews }: { initialReviews?: ReviewDat
                   </h4>
                   <div className="flex gap-0.5 text-accent">
                     {[...Array(review.rating || 5)].map((_, i) => (
+                      <Star key={i} size={14} fill="currentColor" strokeWidth={0} />
+                    ))}
+                  </div>
+                </div>
+              </div>
 
               <p className="text-secondary-light leading-relaxed relative z-10 font-light flex-grow">
                 "{review.text}"
@@ -104,7 +109,7 @@ export default function Reviews({ initialReviews }: { initialReviews?: ReviewDat
               <div className="mt-6 pt-6 border-t border-surface relative z-10">
                 <span className="text-[11px] font-semibold tracking-wider uppercase text-secondary-light/60 flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-green-500/80"></span>
-                  Verified Client
+                  Cliente Verificado
                 </span>
               </div>
             </motion.div>
