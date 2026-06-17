@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🦷 Template Odontológico
 
-## Getting Started
+Um template web moderno, responsivo e de alta performance desenvolvido especificamente para clínicas odontológicas e dentistas independentes. Focado em conversão de agendamentos e apresentação de serviços com excelência.
 
-First, run the development server:
+## 🚀 Tecnologias Utilizadas
 
+Este projeto foi construído utilizando as ferramentas mais modernas do ecossistema front-end:
+
+* **[React](https://reactjs.org/)**: Biblioteca para construção de interfaces de usuário.
+* **[Next.js](https://nextjs.org/)**: Framework React com App Router para renderização otimizada e roteamento.
+* **[TypeScript](https://www.typescriptlang.org/)**: Tipagem estática para maior escalabilidade e segurança do código.
+* **[Tailwind CSS](https://tailwindcss.com/)**: Framework utilitário de CSS para estilização ágil e responsiva.
+
+## ✨ Funcionalidades
+
+* **Design Responsivo (Mobile First):** Experiência fluida em smartphones, tablets e desktops.
+* **Performance Otimizada:** Carregamento rápido e otimização de imagens através do Next.js.
+* **Componentização Modular:** Arquitetura limpa para fácil manutenção e personalização das seções (Hero, Sobre, Serviços, Depoimentos, Contato).
+* **SEO Friendly:** Estrutura otimizada para motores de busca.
+
+## 🛠️ Como Executar o Projeto
+
+### Pré-requisitos
+
+Certifique-se de ter instalado em sua máquina:
+* [Node.js](https://nodejs.org/) (v18 ou superior)
+* npm, yarn ou pnpm
+
+### Instalação e Execução
+
+1. Clone o repositório:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone [[https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)](https://github.com/Zev07/template-dentista/)
 ```
+2. Acesse a pasta do projeto:
+```
+cd seu-repositorio
+```
+3. Instale as dependências:
+```
+npm install
+# ou
+yarn install
+# ou
+pnpm install
+```
+4. Inicie o servidor de desenvolvimento:
+```
+npm run dev
+# ou
+yarn dev
+# ou
+pnpm dev
+```
+5. Abra http://localhost:3000 no seu navegador para ver o resultado.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Estrutura Principal
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* /app - Roteamento principal da aplicação e páginas.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* /components - Componentes reutilizáveis de interface (ex: Navbar, Footer, Cards).
 
-## Learn More
+* /public - Ativos estáticos, como imagens e ícones.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 👨‍💻 Autor
+Desenvolvido por [José Silva/Zev07] - Arquiteto de Software / Desenvolvedor
